@@ -1,0 +1,9 @@
+testset,topic,variant,clip,class,method,quality,bits_per_sample,kbps,snr_db,percloss,encode_s,decode_s,compressed_bytes,kit
+sqam-v1,1,a,tonal_trumpet.wav,tonal,baseline,50,1.46094,128.855,11.972,0.396267,4.51,7.89,96492,2026-11-18
+sqam-v1,1,a,tonal_trumpet.wav,tonal,baseline,100,1.64464,145.057,16.675,0.186097,4.9,8.19,108625,2026-11-18
+sqam-v1,1,a,tonal_trumpet.wav,tonal,baseline,200,2.04819,180.651,21.109,0.0630596,4.53,8.04,135279,2026-11-18
+sqam-v1,1,a,tonal_trumpet.wav,tonal,baseline,400,2.72705,240.526,26.171,0.0193156,4.61,7.87,180116,2026-11-18
+sqam-v1,1,a,poly_wind.wav,polyphonic,baseline,50,1.44716,127.639,3.819,0.788195,6.15,7.52,95582,2026-11-18
+sqam-v1,1,a,poly_wind.wav,polyphonic,baseline,100,1.71063,150.878,8.53,0.34675,4.67,5.6,112984,2026-11-18
+sqam-v1,1,a,poly_wind.wav,polyphonic,baseline,200,2.29824,202.705,14.087,0.104937,6.42,5.91,151794,2026-11-18
+sqam-v1,1,a,poly_wind.wav,polyphonic,baseline,400,3.21366,283.445,20.068,0.02711,7.75,5.88,212256,2026-11-18

@@ -1,0 +1,61 @@
+testset,clip,class,method,quality,bits_per_sample,kbps,snr_db,percloss,encode_s,decode_s,compressed_bytes,kit
+sqam-v1,tonal_trumpet.wav,tonal,LR baseline,50,1.46094,128.855,11.972,0.396267,7.3,7.5,96492,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,LR baseline,100,1.64464,145.057,16.675,0.186097,6.39,7.23,108625,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,LR baseline,200,2.04819,180.651,21.109,0.0630596,6.25,6.31,135279,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,LR baseline,400,2.72705,240.526,26.171,0.0193156,5.57,6.48,180116,2026-11-18
+sqam-v1,transient_claves.wav,transient,LR baseline,50,1.48628,131.09,9.046,14.1062,7.67,11.07,98166,2026-11-18
+sqam-v1,transient_claves.wav,transient,LR baseline,100,1.72235,151.912,13.371,7.32714,7.84,6.44,113758,2026-11-18
+sqam-v1,transient_claves.wav,transient,LR baseline,200,2.25401,198.804,18.645,3.06231,6.96,7.36,148873,2026-11-18
+sqam-v1,transient_claves.wav,transient,LR baseline,400,3.10076,273.487,24.705,0.859979,5.1,6.74,204799,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,LR baseline,50,1.44716,127.639,3.819,0.788195,7.02,6.37,95582,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,LR baseline,100,1.71063,150.878,8.53,0.34675,5.2,6.49,112984,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,LR baseline,200,2.29824,202.705,14.087,0.104937,5.33,7.51,151794,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,LR baseline,400,3.21366,283.445,20.068,0.02711,5.05,6.29,212256,2026-11-18
+sqam-v1,noise_pink.wav,noise,LR baseline,50,1.33123,117.414,1.856,1.09199,6.5,6.3,87925,2026-11-18
+sqam-v1,noise_pink.wav,noise,LR baseline,100,1.71291,151.078,7.179,0.35428,5.05,7.47,113134,2026-11-18
+sqam-v1,noise_pink.wav,noise,LR baseline,200,2.46398,217.323,13.203,0.091352,7.47,6.33,162741,2026-11-18
+sqam-v1,noise_pink.wav,noise,LR baseline,400,3.40502,300.323,19.219,0.0229428,6.42,8.72,224895,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,LR baseline,50,1.44316,127.287,8.685,0.431462,9.96,10.49,95318,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,LR baseline,100,1.64465,145.058,13.499,0.203594,7.35,7.67,108626,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,LR baseline,200,2.0719,182.742,19.014,0.0658254,7.24,8.69,136845,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,LR baseline,400,2.79824,246.805,24.525,0.0196158,6.56,6.79,184818,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS min rule,50,1.29638,114.34,13.49,0.365017,5.53,5.89,85623,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS min rule,100,1.49331,131.71,18.005,0.171619,5.14,6.62,98630,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS min rule,200,1.91387,168.803,22.686,0.0589245,4.9,5.85,126407,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS min rule,400,2.62411,231.446,27.691,0.0179907,5.9,5.86,173317,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS min rule,50,1.31494,115.977,9.579,9.98119,5.36,6.59,86849,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS min rule,100,1.57148,138.604,13.577,5.68461,5.75,5.84,103793,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS min rule,200,2.12744,187.64,19.071,2.42927,5.01,6.15,140513,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS min rule,400,2.99879,264.493,25.204,0.619249,5.99,6.2,198064,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS min rule,50,1.30266,114.894,4.983,0.688445,5.59,6.33,86038,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS min rule,100,1.59289,140.493,9.61,0.285539,5.87,6.21,105207,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS min rule,200,2.22231,196.008,15.237,0.08626,4.98,5.77,146779,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS min rule,400,3.13767,276.743,21.146,0.0229419,6.13,6.2,207237,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS min rule,50,1.24243,109.582,2.336,1.04721,6.12,5.81,82060,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS min rule,100,1.63867,144.531,7.723,0.333938,5.17,5.96,108231,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS min rule,200,2.4234,213.744,13.717,0.0865402,5.32,5.99,160061,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS min rule,400,3.36508,296.8,19.771,0.0215911,5.49,5.98,222257,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS min rule,50,1.32395,116.772,11.6,0.299838,5.12,5.99,87444,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS min rule,100,1.54862,136.588,16.634,0.120235,5.32,6.36,102283,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS min rule,200,1.98846,175.382,21.789,0.0432567,4.86,6.93,131334,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS min rule,400,2.68664,236.961,27.503,0.0131493,5.71,6.12,177447,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS direct,50,1.46012,128.783,12.046,0.405466,5.39,6.37,96438,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS direct,100,1.64247,144.866,16.484,0.187548,4.94,5.81,108482,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS direct,200,2.04267,180.163,21.07,0.065349,5.25,6.61,134914,2026-11-18
+sqam-v1,tonal_trumpet.wav,tonal,MS direct,400,2.72352,240.214,26.186,0.0201676,4.96,6.01,179883,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS direct,50,1.48877,131.309,8.762,12.9873,4.87,6.02,98330,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS direct,100,1.72446,152.097,13.112,6.90891,6.08,6.26,113897,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS direct,200,2.2571,199.076,18.412,3.20693,5.29,6.07,149077,2026-11-18
+sqam-v1,transient_claves.wav,transient,MS direct,400,3.10757,274.088,24.669,0.879293,5.33,6.18,205249,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS direct,50,1.44586,127.525,3.808,0.83516,4.92,6.82,95496,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS direct,100,1.70847,150.687,8.479,0.375544,4.95,6.15,112841,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS direct,200,2.29486,202.407,14.091,0.110844,5.46,6.48,151571,2026-11-18
+sqam-v1,poly_wind.wav,polyphonic,MS direct,400,3.21024,283.143,20.047,0.0293405,4.85,5.82,212030,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS direct,50,1.32773,117.106,1.862,1.10037,5.09,6.06,87694,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS direct,100,1.70979,150.803,7.197,0.356491,5.27,5.96,112928,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS direct,200,2.4611,217.069,13.198,0.0925932,4.71,5.91,162551,2026-11-18
+sqam-v1,noise_pink.wav,noise,MS direct,400,3.40413,300.244,19.236,0.0231933,4.85,5.83,224836,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS direct,50,1.44254,127.232,8.686,0.436252,9.57,10.86,95277,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS direct,100,1.64344,144.952,13.535,0.210625,7.98,8.26,108546,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS direct,200,2.07142,182.699,18.948,0.0693413,6.72,8.7,136813,2026-11-18
+sqam-v1,stereo_panned.wav,stereo,MS direct,400,2.79229,246.28,24.555,0.0211644,6.97,10.43,184425,2026-11-18

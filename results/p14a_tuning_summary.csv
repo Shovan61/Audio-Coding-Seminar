@@ -1,0 +1,11 @@
+clip,lr_correlation,method,SNR range compared (dB),bitrate saving vs L/R at equal SNR (%)
+tonal_trumpet.wav,0.37,MS min rule,13.5..26.2,13.9
+tonal_trumpet.wav,0.37,MS direct,12.0..26.2,-0.1
+transient_claves.wav,0.43,MS min rule,9.6..24.7,8.6
+transient_claves.wav,0.43,MS direct,9.0..24.7,-1.1
+poly_wind.wav,0.44,MS min rule,5.0..20.1,10.5
+poly_wind.wav,0.44,MS direct,3.8..20.0,0.0
+noise_pink.wav,-0.00,MS min rule,2.3..19.2,5.9
+noise_pink.wav,-0.00,MS direct,1.9..19.2,0.2
+stereo_panned.wav,1.00,MS min rule,11.6..24.5,16.6
+stereo_panned.wav,1.00,MS direct,8.7..24.5,0.0

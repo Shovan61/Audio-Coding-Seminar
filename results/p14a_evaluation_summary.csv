@@ -1,0 +1,19 @@
+clip,lr_correlation,method,SNR range compared (dB),bitrate saving vs L/R at equal SNR (%)
+tonal_glockenspiel.wav,0.44,MS min rule,15.0..27.5,13.7
+tonal_glockenspiel.wav,0.44,MS direct,14.2..27.5,0.5
+tonal_soprano.wav,0.74,MS min rule,13.1..27.2,14.0
+tonal_soprano.wav,0.74,MS direct,11.6..27.1,0.4
+transient_castanets.wav,0.47,MS min rule,4.9..20.9,9.7
+transient_castanets.wav,0.47,MS direct,3.3..20.9,-0.3
+transient_sidedrum.wav,0.83,MS min rule,6.1..21.5,9.9
+transient_sidedrum.wav,0.83,MS direct,4.6..21.5,0.6
+poly_orchestra.wav,0.55,MS min rule,5.5..20.6,10.8
+poly_orchestra.wav,0.55,MS direct,4.2..20.5,-0.2
+poly_pop.wav,0.28,MS min rule,8.3..22.7,3.9
+poly_pop.wav,0.28,MS direct,6.9..22.7,-0.3
+poly_choir.wav,0.44,MS min rule,5.0..20.4,0.5
+poly_choir.wav,0.44,MS direct,3.9..20.3,-0.8
+noise_cymbal.wav,0.38,MS min rule,4.8..20.2,11.0
+noise_cymbal.wav,0.38,MS direct,4.0..20.2,-0.2
+stereo_phase.wav,0.15,MS min rule,4.7..20.8,13.9
+stereo_phase.wav,0.15,MS direct,4.6..20.8,3.3
