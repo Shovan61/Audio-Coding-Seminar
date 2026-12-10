@@ -2,8 +2,6 @@
 
 # Project 14a: Mid/Side Stereo Coding - Fixed
 
-**Course:** Audio Coding Seminar WS 2026/27, TU Ilmenau  
-**Team:** Arni Saha, Mubeen Khan, Shovan Mazumder, Soumen Talukder
 
 ## 📖 Project Overview
 This repository contains the implementation and evaluation for **Project 14a: Mid/Side Stereo Coding - Fixed**. 
